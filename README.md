@@ -72,6 +72,10 @@ Bambu Lab is a consumer 3D-printing company (X-series, P-series, and A-series pr
 
 Everything profiled for Bambu Lab is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bambu-lab/](https://apis.io/providers/bambu-lab/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Bambu Lab Cloud API](https://apis.io/apis/bambu-lab/bambu-lab-cloud-api/) — Bambu Lab provides a cloud API documented on their wiki, but no public OpenAPI or other machine‑readable contract is available.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -96,19 +100,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://bambulab.com/en-us/policies/terms)
 - [Privacy policy](https://bambulab.com/en-us/policies/privacy)
 - [GitHub](https://github.com/bambulab)
+- [Status](https://status.bambulab.com/)
 
 ## API Evangelist rating
 
-**Kin Score 18.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 19.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 36.8 |
+| Access clarity | 42.6 |
 
 **Agent readiness 0.0** — human-only
 
@@ -133,8 +138,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bambu-lab/](https://apis.io/providers/bambu-lab/).
 
